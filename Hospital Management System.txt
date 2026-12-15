@@ -1,0 +1,184 @@
+!!!!Hospital Management System!!!!
+
+
+#Function 
+hospital=("Raheja Hospital")
+def register_patient():
+  print("\n"+"="*40)
+  print("Patient Registration")
+  print("\n"+"="*40)
+  name=input("Enter you name: ")
+  age=int(input("Enter you age: "))
+  gender=input("Enter you gender: ")
+  phoneno=int(input("Enter you Phoneno: "))
+ #object
+  patient={"name":name,
+           "age":age,
+          "gender":gender,
+          "phoneno":phoneno
+          }
+  print("\nPatient registered successfully!!!")
+  return patient #return statement
+  
+
+
+#New function
+def calculateconsultationfee():
+  print("\n"+"="*40)
+  print("\nAvailable Doctors")
+  print("1.General Physician-500rs")
+  print("2.Cardiologist-1000rs")
+  print("3.Surgeaon-800rs")
+  print("4.Dermatologist-900rs")
+  print("\n"+"="*40)
+
+  choice=int(input("Enter choice(1-4): "))
+  if choice == 1:
+    print("doctor=General physician")
+    print("fees=500rs")
+  elif choice == 2:
+    print("doctor=Cardiologist")
+    print("fees=1000rs")
+  elif choice == 3:
+    print("doctor=Surgeon")
+    print("fees=800rs")
+  elif choice == 4:
+    print("doctor=Dermatologist")
+    print("fees=900rs")
+  else:
+    print("Invalid choice")
+    
+#New func
+def calculate_bill():
+  print("\n"+"="*40)
+  print("Pharmacy Billing")
+  print("="*40)
+  medicine={
+    "Dolo":5,
+    "Paracetamol":15,
+    "Cetirizine":2,
+    "Vitamin C":10,
+    "Zincovit":20
+  }
+  for med,price in medicine.items():
+    print(med,"-",price,"rs")
+
+    
+    
+    
+
+
+calculate_bill()
+#calculateconsultationfee()
+  
+  
+
+
+
+
+
+#register_patient()  #func call
+
+
+choice then calculate 
+Invoice
+
+
+
+
+
+#Function 
+hospital=("Raheja Hospital")
+def register_patient():
+  print("\n"+"="*40)
+  print("Patient Registration")
+  print("\n"+"="*40)
+  name=input("Enter you name: ")
+  age=int(input("Enter you age: "))
+  gender=input("Enter you gender: ")
+  phoneno=int(input("Enter you Phoneno: "))
+ #object
+  patient={"name":name,
+           "age":age,
+          "gender":gender,
+          "phoneno":phoneno
+          }
+  print("\nPatient registered successfully!!!")
+  return patient #return statement
+  
+
+
+#New function
+def calculateconsultationfee():
+  print("\n"+"="*40)
+  print("\nAvailable Doctors")
+  print("1.General Physician-500rs")
+  print("2.Cardiologist-1000rs")
+  print("3.Surgeaon-800rs")
+  print("4.Dermatologist-900rs")
+  print("\n"+"="*40)
+
+  choice=int(input("Enter choice(1-4): "))
+  if choice == 1:
+    doctor="General Physician"
+    fees=500
+  elif choice == 2:
+    doctor="Cardiologist"
+    fees=1000
+  elif choice == 3:
+    doctor="Surgeaon"
+    fees=800
+  elif choice == 4:
+    doctor="Dermatologist"
+    fees=900
+  else:
+    print("Invalid choice")
+
+    return doctor,fees
+    
+#New func
+def calculate_bill():
+  print("\n"+"="*40)
+  print("Pharmacy Billing")
+  print("="*40)
+  medicine={
+    "dolo":5,
+    "paracetamol":15,
+    "cetirizine":2,
+    "vitamin C":10,
+    "zincovit":20
+  }
+
+  print("\n"+"*"*40,"\nAvailable Medicine","\n"+"*"*40)
+  for med,price in medicine.items():
+    print(med,"-",price,"rs")
+
+  total=0
+
+ while True:
+  med_name=input("Enter medicine name (or enter done to finish):")
+  if med_name.lower=="done":
+    break
+  if med_name in medicine:
+    quantity=int(input("Enter quantity:"))
+    if quantity<=0:
+      print("Quantity must be greater than 0")
+        continue
+    amount=medicine[med_name]*quantity
+    total=total+amount
+    print("Medicine Added:",med_name)
+    print("Amount:",amount)
+    else:
+      print("Medicine not available!!")
+  print("Final Amount is:",total)
+  return total
+
+  
+    
+    
+calculate_bill()
+#calculateconsultationfee()
+  
+
+  
+  

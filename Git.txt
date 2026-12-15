@@ -1,0 +1,26 @@
+Git 
+App desktop
+On local machine
+Set conf like email username
+Set origin
+
+
+#To check configuration
+git config --list
+#To set configuration
+git config --global user.name ""
+git config --global user.email ""
+git init
+git status
+git add .
+git commit -m "First commit"
+git checkout -b main
+git remote add origin GitHub link
+git push -u origin main
+
+
+GitHub
+website
+store
+create acc
+create repo

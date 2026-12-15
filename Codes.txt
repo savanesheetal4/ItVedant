@@ -217,3 +217,110 @@ for i in list:
 print("Even number in list",even)
 print("Odd number in list",odd)
 
+
+
+
+#Functions
+def product_details():
+  id=int(input("Enter Id:"))
+  pname=input("Enter Product Name:")
+  price=int(input("Enter Price:"))
+  quantity=int(input("Enter Quantity:"))
+  print("\n\t!!!Product Details!!!\n")
+  print("Product ID:",id,"\tProduct Name:",pname)
+  print("Product Price:",price ,"\tProduct Quantity:",quantity)
+  return price,quantity,pname
+
+
+def customer_details():
+  print("\n\t!!customer details!! ")
+  name = input("Enter name of customer: ")
+  phone= input("Enter contact num: ")
+  email= input("Enter email: ")
+
+  if name=="":
+    print("Name is required")
+    return None
+
+  if email.endswith("@gmail.com"):
+    print("valid email")
+    
+  else:
+    print("Invalid email")
+    return None
+    
+
+  if len(phone)!=10 or not phone.isdigit():
+    print("Invalid phone number")
+    return None
+
+  print("\n\tRegistered Customer Details\n")
+  print("Customer name: ",name)
+  print("Email: ",email)
+  print("Contact num: ",phone)
+  return name,phone,email
+  
+def billing():
+  price,quantity,pname=product_details()
+  name,phone,email=customer_details()
+  print("\n\tChacha ki dukaan\n")
+  print("Customer name:",name, "\tPhone: ",phone)
+  print("Email:",email)
+  print("Product Name:",pname)
+  print("Product price per unit:",price)
+  print("Total quantity:",quantity)
+  Totalprice=price*quantity
+  print("Total price:",Totalprice)
+  Discountpercentage=int(input("Discount percentage:"))
+  discountprice= Totalprice * Discountpercentage / 100
+  Totalbill=Totalprice-discountprice
+  print("Total bill:",Totalbill)
+  print("Select payment option:\n1.UPI \n2.Cash \n3.Card")
+  choice=input("Payment done(yes/no):")
+  choice.lower()
+  if choice=="yes":
+    print("Thank you!")
+  else:
+    print("Try next time")
+billing()
+
+
+
+import time
+def login_system():
+  correct_pass="Admin@123"
+  attempt=0
+  while attempt<3:
+    password=input("Enter password:")
+    if password == correct_pass:
+      print("Access granted")
+      break
+    else:
+      attempt+=1
+      print("Wrong password")
+
+    if attempt ==3:
+      print("Access blocked")
+      time.sleep(10)
+      login_system()
+
+
+login_system()
+
+
+  
+
+trustedip=["192.168.0.1",
+          "192.168.0.6",
+          "192.168.0.10",
+          "192.168.0.21",
+          "192.168.1.11"]
+
+ip=input("Enter your ip:")
+
+if ip in trustedip:
+  print("Ip is in our system. Access granted")
+else:
+  print("Ip is not in system. Access deny")
+
+  

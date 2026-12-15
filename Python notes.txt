@@ -1,0 +1,50 @@
+Python notes 
+
+Python builtin functions
+
+lower-Used to lower the words
+upper-Used to uppercase the words
+capitalize-capital first letter of string
+swapcase- lowercase change to uppercase and vice versa
+find- finds the given alpha in word
+index- find index postion of letter
+count- Counts the words
+replace - 
+split
+join
+startswith
+endswith
+format
+isaplha()
+isdigit
+
+
+duplicate
+frequency Logic building string programs
+
+# Function in python
+
+\n to print on next line
+There are 3 steps in functions declaration
+1.To declare function     #def functionname():
+2.definition of function variable and print statement, return func ,object
+We can create object and return that object when there are multiple varibales *For example patient={"name":name,"age":age,"gender":gender} and then return patient, it will give all the further answer.
+3.calling of function  #functionname() 
+
+
+break and continue
+Break is used to terminate the loop or condition For eg stop at 5 It will terminate at 5
+Continue is used to start the iteration from that condition for example i=5 then loop will start at 5
+
+medicine[med_name] this statement is used to fetch the value from previous list.
+
+
+
+tuple()immutable
+List[]Muttable
+Dictionary{}
+Set{}
+
+
+
+
